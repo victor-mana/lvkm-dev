@@ -1,6 +1,6 @@
 # lvkm.dev
 
-Victor Mana’s professional portfolio and AI software showcase. The site introduces his work to founders who need a working AI prototype, gives prospective clients and remote teams concrete work samples, and provides a home for sanitized public demos.
+Victor Manalang’s professional portfolio and AI software showcase. The site introduces his work to founders who need a working AI prototype, gives prospective clients and remote teams concrete work samples, and provides a home for sanitized public demos.
 
 ## Goals
 
@@ -18,6 +18,11 @@ Victor Mana’s professional portfolio and AI software showcase. The site introd
 | [Manbrella Packaging](https://manbrellapackaging.com) | Public website | Company site for Manbrella Packaging Experts / Manbrella Corporation. |
 | Manbrella Assistant | Internal project | Email and messaging assistant with human approval before sending. |
 | BetterManda.org | Planned | Mandaluyong services directory inspired by [BetterGov.ph](https://github.com/bettergovph/bettergov). |
+| Comparator PDF | Working prototype | Local-first PDF form filler that shows the source of every value. |
+| Sentinel | In daily use | Software delivery pipeline: Intake, Spec, Build, Ship with file-based gates. |
+| ScratchPad | In development | Android voice scratch paper with an on-device AI model. |
+
+The homepage shows each system as a spec sheet with numbered callouts. Manbrella OS and Manbrella Assistant use drawn schematics with example data until the sanitized showcase exists. Screenshot sources are listed in `public/screens/SOURCES.md`; only inspected, data-free images go in `public/`.
 
 ## Planned public code showcases
 
@@ -29,6 +34,8 @@ Victor Mana’s professional portfolio and AI software showcase. The site introd
 
 Public releases need review of source, assets, fixtures, and Git history for private material before links are added.
 
+Placeholder public repositories (README only, no code yet) exist under `victor-mana`: `ops-platform-showcase`, `approval-gateway-assistant`, `sentinel-factory-template`, `pdf-form-comparator`, `scratchpad-android`. The site links them only after their sanitized code is published.
+
 ## Run locally
 
 Use Node.js 20.9 or newer.
@@ -38,4 +45,4 @@ npm ci
 npm run dev
 ```
 
-Open http://localhost:3000. Run `npm run build` to verify the production build. The site uses Next.js App Router, TypeScript, and Tailwind CSS and requires no environment variables.
+Open http://localhost:3000. Run `npm run build` to verify the production build. The site uses Next.js App Router, TypeScript, plain CSS (with Tailwind's reset) and Motion, and requires no environment variables. The intake form opens the visitor's mail app until a form backend is chosen.
