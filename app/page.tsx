@@ -38,7 +38,7 @@ export default function Home() {
             <a href="#work">Work</a>
             <a href="#process">Process</a>
             <a href="#contact" className="nav-cta">
-              Send a process
+              Contact
             </a>
           </nav>
         </div>

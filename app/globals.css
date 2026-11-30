@@ -238,7 +238,7 @@ img { display: block; max-width: 100%; height: auto; }
 }
 @keyframes rise { from { opacity: 0; transform: translateY(18px); } }
 @keyframes rise-s { from { opacity: 0; transform: translateY(6px); } }
-@keyframes slide { from { opacity: 0; transform: translate(26px, 14px); } }
+@keyframes slide { from { opacity: 0; transform: translateY(22px); } }
 @keyframes fade { from { opacity: 0.35; } }
 @keyframes fadeup { from { opacity: 0.3; transform: translateY(16px); } }
 @keyframes ring { 0% { opacity: 0.9; transform: scale(1); } 70%, 100% { opacity: 0; transform: scale(1.12, 1.5); } }
