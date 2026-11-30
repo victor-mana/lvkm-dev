@@ -14,7 +14,7 @@ Victor Manalang’s professional portfolio and AI software showcase. The site in
 
 | Project | Status | Summary |
 | --- | --- | --- |
-| [Manbrella OS](https://os.packagingexpertsgroup.com) | Internal platform | Packaging operations software for orders, inventory, and approvals. |
+| Manbrella OS | Internal platform | Packaging operations software for orders, inventory, and approvals. |
 | [Manbrella Packaging](https://manbrellapackaging.com) | Public website | Company site for Manbrella Packaging Experts / Manbrella Corporation. |
 | Manbrella Assistant | Internal project | Email and messaging assistant with human approval before sending. |
 | BetterManda.org | Planned | Mandaluyong services directory inspired by [BetterGov.ph](https://github.com/bettergovph/bettergov). |
@@ -22,7 +22,7 @@ Victor Manalang’s professional portfolio and AI software showcase. The site in
 | Sentinel | In daily use | Software delivery pipeline: Intake, Spec, Build, Ship with file-based gates. |
 | ScratchPad | In development | Android voice scratch paper with an on-device AI model. |
 
-The homepage shows each system as a spec sheet with numbered callouts. Manbrella OS and Manbrella Assistant use drawn schematics with example data until the sanitized showcase exists. Screenshot sources are listed in `public/screens/SOURCES.md`; only inspected, data-free images go in `public/`.
+The homepage opens with real screens of Manbrella OS, then a click-through (`app/components/PreviewClicker.tsx`, steps in `app/data/flows.json`) that walks through each system. Every screen is a capture from a local run on made-up data; sources, crops and rejected images are listed in `public/screens/SOURCES.md`. Only inspected, data-free images go in `public/`. The internal platform has no public address and is not linked. Review notes are in `docs/design-review-fable.md`; copy that waits for approval is in `docs/copy-draft.md`.
 
 ## Planned public code showcases
 
@@ -34,7 +34,7 @@ The homepage shows each system as a spec sheet with numbered callouts. Manbrella
 
 Public releases need review of source, assets, fixtures, and Git history for private material before links are added.
 
-Placeholder public repositories (README only, no code yet) exist under `victor-mana`: `ops-platform-showcase`, `approval-gateway-assistant`, `sentinel-factory-template`, `pdf-form-comparator`, `scratchpad-android`. The site links them only after their sanitized code is published.
+Placeholder public repositories (README only, no code yet) exist under `victor-mana`: `ops-platform-showcase`, `approval-gateway-assistant`, `sentinel-factory-template`, `pdf-form-comparator`, `scratchpad-android`. The site links them only after their sanitized code is published. Licence for all public code: all rights reserved, source visible for viewing only.
 
 ## Run locally
 
@@ -45,4 +45,4 @@ npm ci
 npm run dev
 ```
 
-Open http://localhost:3000. Run `npm run build` to verify the production build. The site uses Next.js App Router, TypeScript, plain CSS (with Tailwind's reset) and Motion, and requires no environment variables. The intake form opens the visitor's mail app until a form backend is chosen.
+Open http://localhost:3000. Run `npm run build` to verify the production build. The site uses Next.js App Router, TypeScript, plain CSS (with Tailwind's reset), and requires no environment variables. The intake form opens the visitor's mail app until a form backend is chosen.

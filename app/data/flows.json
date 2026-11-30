@@ -1,0 +1,177 @@
+[
+  {
+    "id": "os",
+    "name": "Manbrella OS",
+    "status": "Internal platform",
+    "blurb": "From sign-in to a truck being loaded.",
+    "steps": [
+      {
+        "src": "/screens/os-login.webp", "w": 1600, "h": 1000, "kind": "browser",
+        "alt": "Manbrella OS sign-in page with one field for a work email and a button to email a sign-in link",
+        "title": "Sign in",
+        "caption": "No passwords. Staff get an email link, and only people the owner has added get in.",
+        "hot": { "x": 33.4, "y": 57.6, "w": 33.2, "h": 7.4 }
+      },
+      {
+        "src": "/screens/os-today.webp", "w": 1600, "h": 1000, "kind": "browser",
+        "alt": "Today page for an order desk user listing six next steps, each tied to an order and a due time",
+        "title": "Your next steps",
+        "caption": "Each person lands on their own list. A step closes when the real action happens, not when someone ticks a box.",
+        "hot": { "x": 0.8, "y": 32.4, "w": 16.3, "h": 5.2 }
+      },
+      {
+        "src": "/screens/os-orders.webp", "w": 1600, "h": 1066, "kind": "browser",
+        "alt": "Official Order Book table with five open orders, their status and who has each one now",
+        "title": "The order book",
+        "caption": "Every inquiry gets a number before anyone answers it. The book shows who has each order and what happens next.",
+        "hot": { "x": 21.4, "y": 84.4, "w": 72, "h": 8.8 }
+      },
+      {
+        "src": "/screens/os-order.webp", "w": 1600, "h": 1000, "kind": "browser",
+        "alt": "Order page for a sample customer showing the accepted quote, the payment and a scheduled release slip",
+        "title": "One order, one page",
+        "caption": "Quote, payment and release slip in one place. This one is paid in full, so the release could be scheduled.",
+        "hot": { "x": 0.8, "y": 27.2, "w": 16.3, "h": 5.2 }
+      },
+      {
+        "src": "/screens/os-approval.webp", "w": 1600, "h": 778, "kind": "browser",
+        "alt": "Approvals page with one waiting request: a quote priced below the margin floor, with Approve and Deny buttons",
+        "title": "Held for approval",
+        "caption": "A quote priced under the margin floor cannot be sent. It waits here for the owner, with the reason attached.",
+        "hot": { "x": 45.3, "y": 42.6, "w": 7.9, "h": 6.6 }
+      },
+      {
+        "src": "/screens/os-approved.webp", "w": 1600, "h": 656, "kind": "browser",
+        "alt": "Approvals page after the decision: nothing waiting, and the approved quote listed under recent decisions",
+        "title": "Approved, and logged",
+        "caption": "The decision applies at once and stays on record. Next: what the warehouse sees.",
+        "hot": { "x": 0.8, "y": 80.2, "w": 16.3, "h": 7.4 }
+      },
+      {
+        "src": "/screens/os-warehouse.webp", "w": 780, "h": 1480, "kind": "phone",
+        "alt": "Warehouse app on a phone showing one release of 100 boxes with a Start loading button and Filipino labels",
+        "title": "The warehouse view",
+        "caption": "The same order on the loader's phone. Boxes, pallets and which lot to load first. No prices, no payment details, labels in Filipino."
+      }
+    ]
+  },
+  {
+    "id": "assistant",
+    "name": "Manbrella Assistant",
+    "status": "Internal project",
+    "blurb": "A chat request becomes a record only after a person approves.",
+    "note": "The Assistant itself lives in Telegram and Gmail. These screens show the approval side, inside Manbrella OS.",
+    "steps": [
+      {
+        "src": "/screens/assistant-proposals.webp", "w": 1600, "h": 1044, "kind": "browser",
+        "alt": "Approvals page listing two proposals from Manbrella Assistant to record expenses, each showing who asked on Telegram",
+        "title": "It proposes",
+        "caption": "A staff member asked the Assistant on Telegram to log two expenses. It cannot write records, so it files proposals that say who asked and what would change.",
+        "hot": { "x": 22.6, "y": 20.6, "w": 43.4, "h": 34 }
+      },
+      {
+        "src": "/screens/assistant-finance.webp", "w": 1600, "h": 712, "kind": "browser",
+        "alt": "The same proposal as seen by the finance reviewer, with an Approve button",
+        "title": "The rule picks the approver",
+        "caption": "The smaller expense goes to the finance reviewer, the larger one to the owner. A rule in the database decides that, not the model.",
+        "hot": { "x": 45.3, "y": 85.2, "w": 7.9, "h": 6.8 }
+      },
+      {
+        "src": "/screens/assistant-approved.webp", "w": 1600, "h": 1044, "kind": "browser",
+        "alt": "Approvals page after the owner approved one proposal, now listed under recent decisions with an Approved notice",
+        "title": "A person approves",
+        "caption": "Only now does the record exist. The decision is listed with the proposal it came from.",
+        "fx": 0.6, "fy": 0.92
+      }
+    ]
+  },
+  {
+    "id": "sentinel",
+    "name": "Sentinel",
+    "status": "In daily use",
+    "blurb": "The pipeline that builds and checks the other systems.",
+    "note": "The board page is the real one. The jobs on it are made up.",
+    "steps": [
+      {
+        "src": "/screens/sentinel-board.webp", "w": 1600, "h": 1000, "kind": "browser",
+        "alt": "Sentinel board with columns for Spec, Build, Ship and Needs you, each holding job cards",
+        "title": "One road for every job",
+        "caption": "Intake, Spec, Build, Ship. Each job is a card that moves left to right, and no job skips a column.",
+        "hot": { "x": 1.4, "y": 13.2, "w": 54, "h": 3.6 }
+      },
+      {
+        "src": "/screens/sentinel-board.webp", "w": 1600, "h": 1000, "kind": "browser",
+        "alt": "Sentinel board with columns for Spec, Build, Ship and Needs you, each holding job cards",
+        "title": "Checked by someone else",
+        "caption": "Separate reviewers check each build for different things. Their verdicts sit on the card: pass, or changes needed.",
+        "hot": { "x": 20, "y": 64.2, "w": 17.4, "h": 13 }
+      },
+      {
+        "src": "/screens/sentinel-board.webp", "w": 1600, "h": 1000, "kind": "browser",
+        "alt": "Sentinel board with columns for Spec, Build, Ship and Needs you, each holding job cards",
+        "title": "A file for every step",
+        "caption": "When a job needs a decision it stops under Needs you. Every step leaves a file, so a fresh session can pick a job up from its paper trail.",
+        "hot": { "x": 73.8, "y": 25.6, "w": 25.6, "h": 62 }
+      }
+    ]
+  },
+  {
+    "id": "comparator",
+    "name": "Comparator PDF",
+    "status": "Working prototype",
+    "blurb": "Fills a PDF form from your own files and shows where each answer came from.",
+    "note": "Shown with a made-up form and made-up source files.",
+    "steps": [
+      {
+        "src": "/screens/comparator-review.webp", "w": 1600, "h": 1000, "kind": "browser",
+        "alt": "Comparator review screen: a field list on the left with seven fields marked Verified and one Not found, and the PDF form in the middle",
+        "title": "It reads the form",
+        "caption": "Give it the PDF someone sent you. It lists every field, looks for each answer in your own files and marks what it could back up.",
+        "hot": { "x": 1.7, "y": 25.1, "w": 18.9, "h": 6.7 }
+      },
+      {
+        "src": "/screens/comparator-evidence.webp", "w": 1600, "h": 1000, "kind": "browser",
+        "alt": "Comparator with the Company name field selected: the suggested value beside the source document line it was taken from",
+        "title": "A receipt for every field",
+        "caption": "Pick a field and the source opens beside it, with the exact line marked. You accept, edit or reject each one.",
+        "hot": { "x": 1.7, "y": 50.3, "w": 18.9, "h": 4.6 }
+      },
+      {
+        "src": "/screens/comparator-not-found.webp", "w": 1600, "h": 1000, "kind": "browser",
+        "alt": "Comparator with the Material field selected and marked Not found, with no suggested value",
+        "title": "It says when it does not know",
+        "caption": "No supporting line in the sources means no answer. The field stays empty for a person to fill.",
+        "fx": 0.78, "fy": 0.78
+      }
+    ]
+  },
+  {
+    "id": "scratchpad",
+    "name": "ScratchPad",
+    "status": "In development",
+    "blurb": "Voice notes that get interviewed by a model on the phone.",
+    "note": "Captured on an Android emulator with a made-up test note.",
+    "steps": [
+      {
+        "src": "/screens/scratchpad-question.webp", "w": 720, "h": 1600, "kind": "phone",
+        "alt": "ScratchPad interview screen showing the exact words of a note and a first follow-up question in Filipino",
+        "title": "Say it, and it keeps your words",
+        "caption": "You speak or type the idea. The app keeps the exact words, then asks its first question.",
+        "hot": { "x": 3.9, "y": 31.2, "w": 78, "h": 7.6 }
+      },
+      {
+        "src": "/screens/scratchpad-interview.webp", "w": 720, "h": 1600, "kind": "phone",
+        "alt": "ScratchPad interview with a titled note so far, the user's answer and a second follow-up question",
+        "title": "It asks the next question",
+        "caption": "The model runs on the phone itself. It titles the note, fills it in as you answer, and keeps asking until you say that is it.",
+        "hot": { "x": 3.9, "y": 29.9, "w": 92.2, "h": 19.6 }
+      },
+      {
+        "src": "/screens/scratchpad-today.webp", "w": 720, "h": 1600, "kind": "phone",
+        "alt": "ScratchPad Today list holding the new note with its title and first line",
+        "title": "The note lands in today",
+        "caption": "The idea is saved under today, with a title, ready to search later."
+      }
+    ]
+  }
+]

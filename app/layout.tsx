@@ -7,16 +7,16 @@ const archivo = Archivo({ subsets: ["latin"], axes: ["wdth"], variable: "--font-
 const instrument = Instrument_Sans({ subsets: ["latin"], variable: "--font-body", display: "swap" });
 
 export const metadata: Metadata = {
-  title: "Victor Manalang | AI workflows and internal tools",
+  title: "Victor Manalang | Internal tools and AI workflows",
   description:
-    "I turn one repetitive email or spreadsheet process into a working AI prototype your team can try. A person still approves every send.",
+    "I turn one repetitive process into software a small team will use: orders, approvals, stock, and assistants that draft but never send.",
   metadataBase: new URL("https://lvkm.dev"),
 };
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#EEF1EF" },
-    { media: "(prefers-color-scheme: dark)", color: "#0E1311" },
+    { media: "(prefers-color-scheme: light)", color: "#F3F4F1" },
+    { media: "(prefers-color-scheme: dark)", color: "#0E1211" },
   ],
 };
 

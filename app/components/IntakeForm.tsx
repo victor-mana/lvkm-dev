@@ -3,7 +3,8 @@
 import { useState, type FormEvent } from "react";
 
 // No backend yet: the form opens the visitor's mail app with the details filled in.
-const INBOX = "lvk.victorymindset@gmail.com";
+// The inbox is put together only on submit, so the address is never printed on the page.
+const inbox = () => ["lvk.victorymindset", ["gmail", "com"].join(".")].join("@");
 
 export function IntakeForm() {
   const [opened, setOpened] = useState(false);
@@ -12,9 +13,9 @@ export function IntakeForm() {
     e.preventDefault();
     const data = new FormData(e.currentTarget);
     const get = (k: string) => String(data.get(k) ?? "").trim();
-    const subject = `Workflow: ${get("company") || get("name")}`;
+    const subject = `Process: ${get("company") || get("name")}`;
     const body = [`Name: ${get("name")}`, `Email: ${get("email")}`, `Company: ${get("company")}`, "", get("process")].join("\n");
-    window.location.href = `mailto:${INBOX}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    window.location.href = `mailto:${inbox()}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     setOpened(true);
   }
 
@@ -44,16 +45,14 @@ export function IntakeForm() {
         />
       </div>
       <div className="form-foot">
-        <span className="small muted">
-          Goes to my inbox. I read every one. Or write to <span className="select">{INBOX}</span>
-        </span>
+        <span className="small muted">Opens your email app with this filled in. Nothing is sent until you press send there.</span>
         <button className="btn primary" type="submit">
-          Send workflow <span className="arr" aria-hidden="true">→</span>
+          Send the process <span className="arr" aria-hidden="true">→</span>
         </button>
       </div>
       {opened && (
         <p role="status" className="status">
-          Your mail app should open with this filled in. If it did not, copy the address above.
+          Your email app should now be open with the message ready. If nothing opened, this device has no email app set up; try from one that does.
         </p>
       )}
     </form>
