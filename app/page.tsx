@@ -205,11 +205,11 @@ export default function Home() {
                   h={1000}
                 />
               </div>
-              <p className="label">Local tool for paperwork · working prototype</p>
+              <p className="label">Paperwork tool · working prototype</p>
               <h3 className="display h3">Comparator PDF</h3>
               <p className="muted">
                 Fills PDF forms from your own files and shows where every answer came from. Supplier questionnaires, spec declarations,
-                account-opening forms. Designed to run locally on your own computer so source files stay on the machine.
+                account-opening forms. Each suggested value opens beside the source line so you can accept, edit or reject it.
               </p>
               <p className="stack">Python · Next.js · SQLite</p>
             </article>
@@ -283,7 +283,7 @@ export default function Home() {
               <p>Orders, approvals, an assistant for email and chat, and the pipeline that builds and checks all of it.</p>
               <p>
                 My tools are used by people who have a truck to load, and they tell me quickly when something is wrong. I build carefully,
-                design around human approval before sending, and say so when I do not know something.
+                design around human review and approval, and say so when I do not know something.
               </p>
             </div>
           </div>

@@ -16,11 +16,11 @@ Victor Manalang’s professional portfolio and AI software showcase. The site in
 | --- | --- | --- |
 | Manbrella OS | Internal platform | Packaging operations software for orders, inventory, and approvals. |
 | [Manbrella Packaging](https://manbrellapackaging.com) | Public website | Company site for Manbrella Packaging Experts / Manbrella Corporation. |
-| Manbrella Assistant | Internal project | Email and messaging assistant with human approval before sending. |
+| Manbrella Assistant | Internal project | Email and messaging assistant whose requests appear as proposals in Manbrella OS. |
 | BetterManda.org | Planned | Mandaluyong services directory inspired by [BetterGov.ph](https://github.com/bettergovph/bettergov). |
-| Comparator PDF | Working prototype | Local-first PDF form filler that shows the source of every value. |
+| Comparator PDF | Working prototype | PDF form filler that shows the source line for each suggested value. |
 | Sentinel | In daily use | Software delivery pipeline: Intake, Spec, Build, Ship with file-based gates. |
-| ScratchPad | In development | Android voice scratch paper designed for on-device follow-up questions. |
+| ScratchPad | In development | Android voice scratch paper that shapes notes through follow-up questions. |
 
 The homepage opens with screens of Manbrella OS, then a click-through (`app/components/PreviewClicker.tsx`, steps in `app/data/flows.json`) that walks through each system. Each product screenshot is captured from a local run or an isolated synthetic copy on made-up data, with prices and sensitive fields redacted (the Manbrella Packaging thumbnail is captured from the public company site); sources, crops, redactions and rejected images are listed in `public/screens/SOURCES.md`. Only inspected, sanitized images go in `public/`. The internal platform has no public address and is not linked. Review notes are in `docs/design-review-fable.md`; copy that waits for approval is in `docs/copy-draft.md`.
 
@@ -28,8 +28,8 @@ The homepage opens with screens of Manbrella OS, then a click-through (`app/comp
 
 - **Manbrella OS and Assistant.** A white-label operations and assistant demo using synthetic data, with a brand and terminology glossary, isolated customer themes, and a reset procedure.
 - **Sentinel v2.** A portable software-delivery workflow template with scripted checks, review stages, and an example project.
-- **Comparator PDF.** A local-first PDF form-filling demo with source citations and synthetic documents.
-- **ScratchPad.** An Android demo for on-device AI and voice capture.
+- **Comparator PDF.** A PDF form-filling demo with source citations and synthetic documents.
+- **ScratchPad.** An Android demo for voice capture and follow-up note shaping.
 - **Later candidates.** VSense dashboard and cost tracking, SkillLab evaluation sandbox, Gemma/GPT-OSS local model routing, Jev integrations, generic MyHarness workflow and evaluation components, generic agent standards, and a coffee savings calculator.
 
 Public releases need review of source, assets, fixtures, and Git history for private material before links are added.
