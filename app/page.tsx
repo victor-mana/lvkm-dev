@@ -179,7 +179,7 @@ export default function Home() {
                 <li>Build</li>
                 <li>Ship</li>
               </ol>
-              <p className="stack">Python · Git worktrees · Claude Code, Codex, Antigravity</p>
+              <p className="stack">Python · Git worktrees · Claude Code, Codex, Antigravity, Cursor</p>
             </div>
             <figure className="night-shot reveal">
               <Shot src="/screens/sentinel-board.webp" alt="The Sentinel board: job cards in Spec, Build, Ship and Needs you columns, with review verdicts on each card" w={1600} h={1000} />
