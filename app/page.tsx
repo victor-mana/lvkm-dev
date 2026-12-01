@@ -18,7 +18,7 @@ const steps = [
   { title: "Pick one process", text: "Start from a sample email thread, sheet or form with private details removed. One process, not ten." },
   { title: "Scope honestly", text: "Check whether it fits a small build, needs a trial first, or is better solved without AI. Some jobs only need a cleaner spreadsheet." },
   { title: "Try it on real cases", text: "Test against real examples and check how much manual cleanup is still needed." },
-  { title: "Hand over", text: "Leave the workflow and notes in a state your team can run without lock-in." },
+  { title: "Hand over", text: "Walk through how the workflow runs and review what your team wants to own next." },
 ];
 
 function Shot({ src, alt, w, h, eager }: { src: string; alt: string; w: number; h: number; eager?: boolean }) {
@@ -49,7 +49,7 @@ export default function Home() {
         <section className="hero">
           <div className="wrap">
             <p className="label">Victor Manalang · internal tools and AI workflows</p>
-            <h1 className="display h1">One repetitive process, turned into software your team will use.</h1>
+            <h1 className="display h1">One repetitive process, turned into small operations software.</h1>
             <div className="hero-foot">
               <p className="lede">
                 I build small operations systems: orders, approvals, stock, and assistants that draft proposals for human approval. The
