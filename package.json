@@ -7,15 +7,7 @@
     "build": "next build",
     "start": "next start"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/victor-mana/lvkm-dev.git"
-  },
   "type": "module",
-  "bugs": {
-    "url": "https://github.com/victor-mana/lvkm-dev/issues"
-  },
-  "homepage": "https://github.com/victor-mana/lvkm-dev#readme",
   "private": true,
   "dependencies": {
     "next": "^16.4.6",

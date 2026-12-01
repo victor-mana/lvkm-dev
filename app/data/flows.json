@@ -9,42 +9,42 @@
         "src": "/screens/os-login.webp", "w": 1600, "h": 1000, "kind": "browser",
         "alt": "Manbrella OS sign-in page with one field for a work email and a button to email a sign-in link",
         "title": "Sign in",
-        "caption": "No passwords. Staff get an email link, and only people the owner has added get in.",
+        "caption": "Staff sign in with an emailed link rather than a shared password, and access is limited to owner-added accounts.",
         "hot": { "x": 33.4, "y": 57.6, "w": 33.2, "h": 7.4 }
       },
       {
         "src": "/screens/os-today.webp", "w": 1600, "h": 1000, "kind": "browser",
         "alt": "Today page for an order desk user listing six next steps, each tied to an order and a due time",
         "title": "Your next steps",
-        "caption": "Each person lands on their own list. A step closes when the real action happens, not when someone ticks a box.",
+        "caption": "Each person lands on their own list of open steps tied to real orders and due times.",
         "hot": { "x": 0.8, "y": 32.4, "w": 16.3, "h": 5.2 }
       },
       {
         "src": "/screens/os-orders.webp", "w": 1600, "h": 1066, "kind": "browser",
         "alt": "Official Order Book table with five open orders, their status and who has each one now",
         "title": "The order book",
-        "caption": "Every inquiry gets a number before anyone answers it. The book shows who has each order and what happens next.",
+        "caption": "Open inquiries, quotes and scheduled orders sit in one table showing who owns each order and what comes next.",
         "hot": { "x": 21.4, "y": 84.4, "w": 72, "h": 8.8 }
       },
       {
         "src": "/screens/os-order.webp", "w": 1600, "h": 1000, "kind": "browser",
         "alt": "Order page for a sample customer showing the accepted quote, the payment and a scheduled release slip",
         "title": "One order, one page",
-        "caption": "Quote, payment and release slip in one place. This one is paid in full, so the release could be scheduled.",
+        "caption": "Quote, payment summary and release slip in one place, with amounts blurred for public display.",
         "hot": { "x": 0.8, "y": 27.2, "w": 16.3, "h": 5.2 }
       },
       {
         "src": "/screens/os-approval.webp", "w": 1600, "h": 778, "kind": "browser",
         "alt": "Approvals page with one waiting request: a quote priced below the margin floor, with Approve and Deny buttons",
         "title": "Held for approval",
-        "caption": "A quote priced under the margin floor cannot be sent. It waits here for the owner, with the reason attached.",
+        "caption": "A quote flagged below the margin floor waits here for the owner, with the reason attached.",
         "hot": { "x": 45.3, "y": 42.6, "w": 7.9, "h": 6.6 }
       },
       {
         "src": "/screens/os-approved.webp", "w": 1600, "h": 656, "kind": "browser",
         "alt": "Approvals page after the decision: nothing waiting, and the approved quote listed under recent decisions",
         "title": "Approved, and logged",
-        "caption": "The decision applies at once and stays on record. Next: what the warehouse sees.",
+        "caption": "After approval, the request clears the queue and appears under recent decisions. Next: what the warehouse sees.",
         "hot": { "x": 0.8, "y": 80.2, "w": 16.3, "h": 7.4 }
       },
       {
@@ -66,21 +66,21 @@
         "src": "/screens/assistant-proposals.webp", "w": 1600, "h": 1044, "kind": "browser",
         "alt": "Approvals page listing two proposals from Manbrella Assistant to record expenses, each showing who asked on Telegram",
         "title": "It proposes",
-        "caption": "A staff member asked the Assistant on Telegram to log two expenses. It cannot write records, so it files proposals that say who asked and what would change.",
+        "caption": "A staff member asked the Assistant on Telegram to log two expenses. Instead of writing directly, it files proposals that show who asked and what would change.",
         "hot": { "x": 22.6, "y": 20.6, "w": 43.4, "h": 34 }
       },
       {
         "src": "/screens/assistant-finance.webp", "w": 1600, "h": 712, "kind": "browser",
         "alt": "The same proposal as seen by the finance reviewer, with an Approve button",
-        "title": "The rule picks the approver",
-        "caption": "The smaller expense goes to the finance reviewer, the larger one to the owner. A rule in the database decides that, not the model.",
+        "title": "Routed to the right reviewer",
+        "caption": "In this example, one expense proposal routes to the finance reviewer and the other routes to the owner.",
         "hot": { "x": 45.3, "y": 85.2, "w": 7.9, "h": 6.8 }
       },
       {
         "src": "/screens/assistant-approved.webp", "w": 1600, "h": 1044, "kind": "browser",
         "alt": "Approvals page after the owner approved one proposal, now listed under recent decisions with an Approved notice",
         "title": "A person approves",
-        "caption": "Only now does the record exist. The decision is listed with the proposal it came from.",
+        "caption": "After approval, the decision appears under recent decisions alongside the proposal it came from.",
         "fx": 0.6, "fy": 0.92
       }
     ]
@@ -90,28 +90,28 @@
     "name": "Sentinel",
     "status": "In daily use",
     "blurb": "The pipeline that builds and checks the other systems.",
-    "note": "The board page is the real one. The jobs on it are made up.",
+    "note": "Captured from a local copy of the board with made-up jobs and metadata.",
     "steps": [
       {
         "src": "/screens/sentinel-board.webp", "w": 1600, "h": 1000, "kind": "browser",
         "alt": "Sentinel board with columns for Spec, Build, Ship and Needs you, each holding job cards",
-        "title": "One road for every job",
-        "caption": "Intake, Spec, Build, Ship. Each job is a card that moves left to right, and no job skips a column.",
-        "hot": { "x": 1.4, "y": 13.2, "w": 54, "h": 3.6 }
+        "title": "Four stages on one board",
+        "caption": "Intake, Spec, Build, Ship. Cards move left to right across the columns, with waiting items collected under Needs you.",
+        "hot": { "x": 1.4, "y": 12.0, "w": 65.0, "h": 3.6 }
       },
       {
         "src": "/screens/sentinel-board.webp", "w": 1600, "h": 1000, "kind": "browser",
         "alt": "Sentinel board with columns for Spec, Build, Ship and Needs you, each holding job cards",
         "title": "Checked by someone else",
         "caption": "Separate reviewers check each build for different things. Their verdicts sit on the card: pass, or changes needed.",
-        "hot": { "x": 20, "y": 64.2, "w": 17.4, "h": 13 }
+        "hot": { "x": 18.4, "y": 59.8, "w": 15.2, "h": 7.2 }
       },
       {
         "src": "/screens/sentinel-board.webp", "w": 1600, "h": 1000, "kind": "browser",
         "alt": "Sentinel board with columns for Spec, Build, Ship and Needs you, each holding job cards",
         "title": "A file for every step",
-        "caption": "When a job needs a decision it stops under Needs you. Every step leaves a file, so a fresh session can pick a job up from its paper trail.",
-        "hot": { "x": 73.8, "y": 25.6, "w": 25.6, "h": 62 }
+        "caption": "When a job needs a decision it stops under Needs you, with the step files and verdicts listed in the side panel.",
+        "hot": { "x": 76.2, "y": 23.5, "w": 22.8, "h": 55.5 }
       }
     ]
   },

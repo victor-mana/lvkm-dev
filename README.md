@@ -6,7 +6,7 @@ Victor Manalang’s professional portfolio and AI software showcase. The site in
 
 - Turn one repetitive email or spreadsheet process into a prototype a founder and their team can try.
 - Use fixed-scope freelance engagements to build external case studies and support future project-based, recurring, or remote work. Explore reusable micro-apps where the same problem recurs.
-- Build a service ladder from a free self-serve resource through small automations, pilots, and roughly month-long builds. Offer ongoing support and incremental improvements where the workflow warrants it. Pricing and capacity are still being validated.
+- Explore small scoped automations and prototypes for repetitive workflows. Pricing, scope tiers, and service commitments stay in draft until approved.
 - Document operating decisions such as human approval, access boundaries, and traceability using synthetic examples. Publish reusable, rebrandable demos with a clean way to reset to the generic version.
 - Build BetterManda.org as a separate civic project for finding Mandaluyong services and local information.
 
@@ -22,7 +22,7 @@ Victor Manalang’s professional portfolio and AI software showcase. The site in
 | Sentinel | In daily use | Software delivery pipeline: Intake, Spec, Build, Ship with file-based gates. |
 | ScratchPad | In development | Android voice scratch paper with an on-device AI model. |
 
-The homepage opens with real screens of Manbrella OS, then a click-through (`app/components/PreviewClicker.tsx`, steps in `app/data/flows.json`) that walks through each system. Every screen is a capture from a local run on made-up data; sources, crops and rejected images are listed in `public/screens/SOURCES.md`. Only inspected, data-free images go in `public/`. The internal platform has no public address and is not linked. Review notes are in `docs/design-review-fable.md`; copy that waits for approval is in `docs/copy-draft.md`.
+The homepage opens with screens of Manbrella OS, then a click-through (`app/components/PreviewClicker.tsx`, steps in `app/data/flows.json`) that walks through each system. Each image is captured from a local run or an isolated synthetic copy on made-up data, with prices and sensitive fields redacted; sources, crops, redactions and rejected images are listed in `public/screens/SOURCES.md`. Only inspected, sanitized images go in `public/`. The internal platform has no public address and is not linked. Review notes are in `docs/design-review-fable.md`; copy that waits for approval is in `docs/copy-draft.md`.
 
 ## Planned public code showcases
 
@@ -45,4 +45,4 @@ npm ci
 npm run dev
 ```
 
-Open http://localhost:3000. Run `npm run build` to verify the production build. The site uses Next.js App Router, TypeScript, plain CSS (with Tailwind's reset), and requires no environment variables. The intake form opens the visitor's mail app until a form backend is chosen.
+Open http://localhost:3000. Run `npm run build` to verify the production build. The site uses Next.js App Router, TypeScript, plain CSS (with Tailwind's reset), and requires no environment variables to run locally. The intake form prepares a copyable brief by default, and submits through `/api/contact` when `CONTACT_WEBHOOK_URL` is configured as a server environment variable.

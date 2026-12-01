@@ -8,18 +8,18 @@ How "made-up data" was made sure of: each app ran from a throwaway copy on this 
 | --- | --- | --- | --- |
 | os-login.webp | Manbrella OS sign-in | Local run | Cropped to the centre of the page |
 | os-today.webp | Today page, order desk user | Local run, made-up data | No |
-| os-orders.webp | Official Order Book | Local run, made-up data | No |
-| os-order.webp | One order's page | Local run, made-up data | No |
-| os-approval.webp | Approvals, one quote waiting | Local run, made-up data | No |
+| os-orders.webp | Official Order Book | Local run, made-up data | Monetary amounts blurred |
+| os-order.webp | One order's page | Local run, made-up data | Monetary amounts blurred |
+| os-approval.webp | Approvals, one quote waiting | Local run, made-up data | Monetary amount blurred |
 | os-approved.webp | Approvals after the decision | Local run, made-up data | Bottom strip cropped (a developer-tool badge) |
 | os-warehouse.webp | Warehouse phone view | Local run at phone size, made-up data | No |
-| assistant-proposals.webp | Manbrella Assistant proposals waiting in the OS | Local run, made-up proposals | No |
-| assistant-finance.webp | The same proposal, finance reviewer's view | Local run, made-up data | No |
-| assistant-approved.webp | After the owner approved one | Local run, made-up data | One line blurred: it states real approval limits |
-| sentinel-board.webp | The Sentinel board | A copy of the real board page with its job list replaced by 14 made-up jobs | No |
+| assistant-proposals.webp | Manbrella Assistant proposals waiting in the OS | Local run, made-up proposals | Monetary amounts blurred |
+| assistant-finance.webp | The same proposal, finance reviewer's view | Local run, made-up data | Monetary amounts blurred |
+| assistant-approved.webp | After the owner approved one | Local run, made-up data | Approval-limit line and monetary amounts blurred |
+| sentinel-board.webp | The Sentinel board | Isolated local render of the board template with synthetic workspace metadata, commands, and 14 made-up jobs | No |
 | comparator-review.webp | Comparator PDF review screen | Local run from a scratch copy, made-up form and source files, no model call | Run-cost line blurred (a test figure, not a real cost) |
-| comparator-evidence.webp | A field with its source line | Same | Same |
-| comparator-not-found.webp | A field with no answer found | Same | Same |
+| comparator-evidence.webp | A field with its source line | Same | Run-cost line and synthetic contact email blurred |
+| comparator-not-found.webp | A field with no answer found | Same | Run-cost line blurred |
 | scratchpad-question.webp | ScratchPad interview, first question | Android emulator, a made-up test note | No |
 | scratchpad-interview.webp | ScratchPad interview, note so far | Same | No |
 | scratchpad-today.webp | ScratchPad Today list | Same | No |

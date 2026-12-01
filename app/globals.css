@@ -216,6 +216,12 @@ img { display: block; max-width: 100%; height: auto; }
 .form-foot { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
 .form-foot .small { max-width: 24em; }
 .status { margin: 0; font-weight: 600; color: var(--accent); }
+.status.error { color: #b91c1c; }
+@media (prefers-color-scheme: dark) {
+  .status.error { color: #fca5a5; }
+}
+.hp { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.brief-out { margin: 0; padding: 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font: 14px/1.5 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; }
 
 .site-footer { border-top: 1px solid var(--line); }
 .footer-row { display: flex; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; padding-block: 24px; font-size: 14px; color: var(--muted); }

@@ -2,22 +2,22 @@ import { IntakeForm } from "./components/IntakeForm";
 import { PreviewClicker } from "./components/PreviewClicker";
 
 const osFacts = [
-  { title: "It tells each person the next step", text: "Every order shows the one thing that has to happen next, and whose job it is." },
-  { title: "Roles see only their rows", text: "Access is enforced in the database. The warehouse never sees prices or payment details." },
-  { title: "Safe to tap twice", text: "Every write carries a retry key, so a double tap does not make a double order." },
-  { title: "History cannot be edited", text: "Stock and money records are append-only. A fix is a new line, not a rewrite." },
+  { title: "One next step per order", text: "The Today view lists each person's open actions, tied to an order and a due time." },
+  { title: "Separate views by role", text: "Order desk, approvals and warehouse each get their own screen. The warehouse view shows boxes, pallets and lots without prices or payment details." },
+  { title: "Held for sign-off", text: "Quotes flagged below the margin floor wait in the Approvals view with the reason attached before moving forward." },
+  { title: "Decisions stay on record", text: "Approved and denied requests move into the recent decisions list beside the request that triggered them." },
 ];
 
 const assistantFacts = [
-  { title: "Two front doors", text: "Telegram and Gmail. Only people on the guest list get an answer." },
-  { title: "Drafts and proposals only", text: "It writes replies, looks things up and makes documents. Sending and approving are buttons a person presses." },
-  { title: "Need-to-know by role", text: "The warehouse role never sees prices, amounts or terms, in chat as in the app." },
+  { title: "Two channels", text: "Designed for Telegram and Gmail requests from approved staff accounts." },
+  { title: "Proposals wait for a person", text: "Requests land in the Approvals queue showing who asked and what would change, with Approve and Deny buttons." },
+  { title: "Role-scoped routing", text: "Proposals route to the matching reviewer, such as finance or the owner, based on configured rules." },
 ];
 
 const steps = [
-  { title: "Send one process", text: "A sample email thread, sheet or form, with the private parts blanked out. One process, not ten." },
-  { title: "Get a straight answer", text: "I tell you if it fits a quick build, needs a trial first, or is better done without AI. Some jobs only need a better spreadsheet." },
-  { title: "Try it on real cases", text: "We agree first how to judge it: time saved, and how often staff have to fix the output." },
+  { title: "Pick one process", text: "Start from a sample email thread, sheet or form with private details removed. One process, not ten." },
+  { title: "Scope honestly", text: "Check whether it fits a small build, needs a trial first, or is better solved without AI. Some jobs only need a cleaner spreadsheet." },
+  { title: "Try it on real cases", text: "Agree upfront how to judge it: time saved, and how often staff have to fix the output." },
   { title: "Roll out and hand over", text: "Access rules, a short guide for staff, and notes clear enough for someone else to maintain it." },
 ];
 
@@ -27,6 +27,7 @@ function Shot({ src, alt, w, h, eager }: { src: string; alt: string; w: number; 
 }
 
 export default function Home() {
+  const canSubmit = Boolean(process.env.CONTACT_WEBHOOK_URL?.trim());
   return (
     <>
       <header className="site-header">
@@ -57,7 +58,7 @@ export default function Home() {
               </p>
               <div className="cta-row">
                 <a className="btn primary" href="#contact">
-                  Send me a process <span className="arr" aria-hidden="true">→</span>
+                  Outline a process <span className="arr" aria-hidden="true">→</span>
                 </a>
                 <a className="btn" href="#work">
                   Step through the work
@@ -148,8 +149,8 @@ export default function Home() {
             </div>
             <div className="quote-grid">
               <p className="muted quote-lede">
-                Staff ask it for drafts, lookups and documents on Telegram and Gmail. It does the legwork inside a locked-down container.
-                A separate gateway with no AI in it owns every channel, every button and every send.
+                Staff ask for drafts, lookups and expense entries through Telegram and Gmail. Requests show up as proposals in Manbrella
+                OS, where a person reviews and approves them before any record is created.
               </p>
               <dl className="facts three">
                 {assistantFacts.map((f) => (
@@ -170,8 +171,8 @@ export default function Home() {
               <p className="label">Software delivery pipeline · in daily use</p>
               <h2 className="display h2">Sentinel</h2>
               <p>
-                The factory that builds and checks everything on this page. Every job takes the same road, and every gate answers in one
-                word or says why not.
+                The delivery board used to track builds and reviews across these projects. Jobs move through four stages, with checks and
+                review verdicts shown on each card.
               </p>
               <ol className="gates" aria-label="The four stages">
                 <li>Intake</li>
@@ -183,7 +184,7 @@ export default function Home() {
             </div>
             <figure className="night-shot reveal">
               <Shot src="/screens/sentinel-board.webp" alt="The Sentinel board: job cards in Spec, Build, Ship and Needs you columns, with review verdicts on each card" w={1600} h={1000} />
-              <figcaption className="fine">The real board page, shown with made-up jobs.</figcaption>
+              <figcaption className="fine">Captured from a local copy of the board with made-up jobs and metadata.</figcaption>
             </figure>
           </div>
         </section>
@@ -209,7 +210,7 @@ export default function Home() {
               <h3 className="display h3">Comparator PDF</h3>
               <p className="muted">
                 Fills PDF forms from your own files and shows where every answer came from. Supplier questionnaires, spec declarations,
-                account-opening forms. It runs on your own computer, and only short snippets go to the model.
+                account-opening forms. Designed to run locally on your own computer so source files stay on the machine.
               </p>
               <p className="stack">Python · Next.js · SQLite</p>
             </article>
@@ -257,7 +258,7 @@ export default function Home() {
           <div className="wrap process">
             <div className="process-head reveal">
               <h2 className="display h2">How a job runs</h2>
-              <p className="muted">We start with one process and your real cases. If it does not need AI, I will say so.</p>
+              <p className="muted">Start with one process and real sample cases. Sometimes the right answer is a simpler sheet instead of AI.</p>
             </div>
             <ol className="steps">
               {steps.map((s, i) => (
@@ -282,8 +283,8 @@ export default function Home() {
             <div className="about-copy muted reveal">
               <p>Orders, approvals, an assistant for email and chat, and the pipeline that builds and checks all of it.</p>
               <p>
-                My tools are used by people who have a truck to load, and they tell me quickly when something is wrong. I am one person. I
-                build carefully, I keep a person on every send, and I say so when I do not know something.
+                My tools are used by people who have a truck to load, and they tell me quickly when something is wrong. I build carefully,
+                I keep a person on every send, and I say so when I do not know something.
               </p>
             </div>
           </div>
@@ -293,10 +294,10 @@ export default function Home() {
           <div className="wrap contact">
             <div className="contact-copy">
               <h2 className="display h2">Start with one process.</h2>
-              <p className="muted">Tell me what your team copies, checks or chases every week. Send a sample with the private parts removed.</p>
-              <p className="muted">I will reply with what I would build, what it would not do, and whether it is worth doing at all.</p>
+              <p className="muted">Outline what your team copies, checks or chases every week, using a sample with private details removed.</p>
+              <p className="muted">A good starting brief covers what needs to happen, what should stay manual, and whether software is worth building at all.</p>
             </div>
-            <IntakeForm />
+            <IntakeForm canSubmit={canSubmit} />
           </div>
         </section>
       </main>
