@@ -25,14 +25,6 @@ How "made-up data" was made sure of: each app ran from a throwaway copy on this 
 | scratchpad-today.webp | ScratchPad Today list | Same | No |
 | manbrella-packaging-home.webp | Company site, top of the homepage | https://manbrellapackaging.com (public), 1440x900 | Viewport only; the footer with phone and address is not in frame. |
 
-## Captured and rejected
-
-- Manbrella OS Friday Scorecard, Cash, Price Card, Settings: show real business targets and limits.
-- Manbrella OS Stockroom: fixed text carries a staff first name and a supplier's initials.
-- Manbrella OS Quotes, Companies, Inbox, Time log: clean but thin or empty with this data set.
-- ScratchPad "New note": its help text includes a first name.
-- The real Sentinel board with real jobs: job titles include internal and security work.
-
 ## Not captured
 
 - Manbrella Assistant in Telegram or Gmail: needs the test bot and a signed-in Telegram account.

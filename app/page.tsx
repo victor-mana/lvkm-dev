@@ -17,8 +17,8 @@ const assistantFacts = [
 const steps = [
   { title: "Pick one process", text: "Start from a sample email thread, sheet or form with private details removed. One process, not ten." },
   { title: "Scope honestly", text: "Check whether it fits a small build, needs a trial first, or is better solved without AI. Some jobs only need a cleaner spreadsheet." },
-  { title: "Try it on real cases", text: "Agree upfront how to judge it: time saved, and how often staff have to fix the output." },
-  { title: "Roll out and hand over", text: "Access rules, a short guide for staff, and notes clear enough for someone else to maintain it." },
+  { title: "Try it on real cases", text: "Test against real examples and check how much manual cleanup is still needed." },
+  { title: "Hand over", text: "Leave the workflow and notes in a state your team can run without lock-in." },
 ];
 
 function Shot({ src, alt, w, h, eager }: { src: string; alt: string; w: number; h: number; eager?: boolean }) {
