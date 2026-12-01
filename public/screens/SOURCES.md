@@ -1,12 +1,12 @@
 # Screenshot sources
 
-Every image here was looked at, one by one, before use. None shows a real customer, staff member, email, phone, price, key or address. All captures on 2026-11-30.
+Every image here was looked at, one by one, before use. None shows a real customer, staff member, email, phone, price, key or address. All captures on 2026-11-30; blurred regions use RGBA two-pass box blur (`avgblur`) via `ffmpeg`.
 
 How "made-up data" was made sure of: each app ran from a throwaway copy on this machine, with no link to any live system and no live keys. Manbrella OS ran against a fresh local database; the values its setup scripts ship with (owner account, office address, product codes, price card, bank account names, pickup location) were replaced with made-up ones before any capture, and the companies, people, stock, orders and amounts were then created through the system's own functions. Names used: Dana Cruz, Marco Reyes, Ines Tan, Jun Santos; Sample Foods Corp, Example Preserves Inc., Demo Bakeshop, Test Kitchen Co., Placeholder Sauces.
 
 | File | What it shows | Source | Cropped or blurred |
 | --- | --- | --- | --- |
-| os-login.webp | Manbrella OS sign-in | Local run | Cropped to the centre of the page |
+| os-login.webp | Manbrella OS sign-in | Local run | Cropped to the centre of the page; access notice blurred |
 | os-today.webp | Today page, order desk user | Local run, made-up data | No |
 | os-orders.webp | Official Order Book | Local run, made-up data | Monetary amounts blurred |
 | os-order.webp | One order's page | Local run, made-up data | Monetary amounts blurred |

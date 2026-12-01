@@ -11,7 +11,7 @@ Reviewed: branch `homepage-redesign` at `c2cd147` (the Opus build) and its desig
 5. **Callout leader lines.** Drawn lines to numbered dots looked technical at 1440 px and collapsed to a plain list on phones, so the idea only half existed. Cut. The numbered idea is now real: the click-through, where the numbers are steps in a flow.
 6. **Looping and scattered motion.** Highlight sweeps, a typing effect, a stamp, a flowing dashed line, pulsing rings, all looping. Cut. Motion now: one load sequence in the hero, a fade and pan in the click-through, one hotspot pulse, a light scroll reveal. All off for reduced-motion users.
 7. **A link to the internal platform's address** on the page and in the README. Removed everywhere in this branch. It is still in the git history of `main` and `portfolio-scaffold` (README); history is not rewritten.
-8. **The email address was printed** under the form. Removed. The form still opens the visitor's mail app; the address is only put together when they press the button.
+8. **The email address was printed** under the form. Removed. The form originally opened the visitor's mail app on submit; in the 2026-12-01 pre-deploy review pass, the client-side `mailto:` assembly was removed completely so no personal email appears in client code, and the form now prepares a copyable brief until a backend is chosen.
 9. **Service commitments on the page** ("a paid pilot ... is credited toward a full build", "I stay on to keep it working"). `AGENTS.md` keeps service commitments in draft until Victor approves, so they moved to `docs/copy-draft.md`.
 10. **An animation library for one effect.** `motion` was loaded only to draw the leader lines. Removed; the page is CSS plus one small client component.
 11. **GitHub link in the header.** The profile currently shows README-only placeholder repos. Cut until there is code worth landing on.
@@ -41,7 +41,7 @@ One frame style (radius, shadow) for every screen. One accent colour. Light and 
 ## Still open
 
 - **Assistant chat screens.** The Assistant runs in Telegram and Gmail and has no screen of its own to run locally. What is shown is real: its proposals waiting for approval inside Manbrella OS. A Telegram capture needs the test bot and a signed-in Telegram account, which only Victor has.
-- **The form has no backend.** It opens the visitor's mail app. A visitor with no mail app set up cannot send.
+- **The form has no backend.** Updated 2026-12-01: the form prepares a copyable plain-text brief instead of opening a mail app, so no personal email is embedded in client code until a form backend is chosen.
 - **Left out on purpose:** the OS Friday Scorecard, Price Card, Settings, Cash and Stockroom pages (they show real business targets, limits, a staff first name or a supplier's initials in fixed text), and the ScratchPad "New note" screen (its help text has a first name in it).
 
 ## Licence for public code (Victor, 2026-11-30)

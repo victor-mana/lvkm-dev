@@ -9,7 +9,7 @@
         "src": "/screens/os-login.webp", "w": 1600, "h": 1000, "kind": "browser",
         "alt": "Manbrella OS sign-in page with one field for a work email and a button to email a sign-in link",
         "title": "Sign in",
-        "caption": "Staff sign in with an emailed link rather than a shared password, and access is limited to owner-added accounts.",
+        "caption": "Sign-in screen with a work email field and an emailed sign-in link button.",
         "hot": { "x": 33.4, "y": 57.6, "w": 33.2, "h": 7.4 }
       },
       {
@@ -59,7 +59,7 @@
     "id": "assistant",
     "name": "Manbrella Assistant",
     "status": "Internal project",
-    "blurb": "A chat request becomes a record only after a person approves.",
+    "blurb": "Chat requests appear as proposals in the approvals list for a person to review.",
     "note": "The Assistant itself lives in Telegram and Gmail. These screens show the approval side, inside Manbrella OS.",
     "steps": [
       {
@@ -149,7 +149,7 @@
     "id": "scratchpad",
     "name": "ScratchPad",
     "status": "In development",
-    "blurb": "Voice notes that get interviewed by a model on the phone.",
+    "blurb": "Voice notes shaped through short follow-up questions.",
     "note": "Captured on an Android emulator with a made-up test note.",
     "steps": [
       {
@@ -163,7 +163,7 @@
         "src": "/screens/scratchpad-interview.webp", "w": 720, "h": 1600, "kind": "phone",
         "alt": "ScratchPad interview with a titled note so far, the user's answer and a second follow-up question",
         "title": "It asks the next question",
-        "caption": "The model runs on the phone itself. It titles the note, fills it in as you answer, and keeps asking until you say that is it.",
+        "caption": "In this capture, the app titles the note, fills in details from the reply, and asks the next follow-up question.",
         "hot": { "x": 3.9, "y": 29.9, "w": 92.2, "h": 19.6 }
       },
       {

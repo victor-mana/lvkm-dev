@@ -20,9 +20,9 @@ Victor Manalang’s professional portfolio and AI software showcase. The site in
 | BetterManda.org | Planned | Mandaluyong services directory inspired by [BetterGov.ph](https://github.com/bettergovph/bettergov). |
 | Comparator PDF | Working prototype | Local-first PDF form filler that shows the source of every value. |
 | Sentinel | In daily use | Software delivery pipeline: Intake, Spec, Build, Ship with file-based gates. |
-| ScratchPad | In development | Android voice scratch paper with an on-device AI model. |
+| ScratchPad | In development | Android voice scratch paper designed for on-device follow-up questions. |
 
-The homepage opens with screens of Manbrella OS, then a click-through (`app/components/PreviewClicker.tsx`, steps in `app/data/flows.json`) that walks through each system. Each image is captured from a local run or an isolated synthetic copy on made-up data, with prices and sensitive fields redacted; sources, crops, redactions and rejected images are listed in `public/screens/SOURCES.md`. Only inspected, sanitized images go in `public/`. The internal platform has no public address and is not linked. Review notes are in `docs/design-review-fable.md`; copy that waits for approval is in `docs/copy-draft.md`.
+The homepage opens with screens of Manbrella OS, then a click-through (`app/components/PreviewClicker.tsx`, steps in `app/data/flows.json`) that walks through each system. Each product screenshot is captured from a local run or an isolated synthetic copy on made-up data, with prices and sensitive fields redacted (the Manbrella Packaging thumbnail is captured from the public company site); sources, crops, redactions and rejected images are listed in `public/screens/SOURCES.md`. Only inspected, sanitized images go in `public/`. The internal platform has no public address and is not linked. Review notes are in `docs/design-review-fable.md`; copy that waits for approval is in `docs/copy-draft.md`.
 
 ## Planned public code showcases
 
@@ -45,4 +45,4 @@ npm ci
 npm run dev
 ```
 
-Open http://localhost:3000. Run `npm run build` to verify the production build. The site uses Next.js App Router, TypeScript, plain CSS (with Tailwind's reset), and requires no environment variables to run locally. The intake form prepares a copyable brief by default, and submits through `/api/contact` when `CONTACT_WEBHOOK_URL` is configured as a server environment variable.
+Open http://localhost:3000. Run `npm run build` to verify the production build. The site uses Next.js App Router, TypeScript, plain CSS (with Tailwind's reset), and requires no environment variables. The intake form prepares a copyable plain-text brief until a form backend is chosen.

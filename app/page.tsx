@@ -27,7 +27,6 @@ function Shot({ src, alt, w, h, eager }: { src: string; alt: string; w: number; 
 }
 
 export default function Home() {
-  const canSubmit = Boolean(process.env.CONTACT_WEBHOOK_URL?.trim());
   return (
     <>
       <header className="site-header">
@@ -53,8 +52,8 @@ export default function Home() {
             <h1 className="display h1">One repetitive process, turned into software your team will use.</h1>
             <div className="hero-foot">
               <p className="lede">
-                I build small operations systems: orders, approvals, stock, and assistants that draft but never send. The screens below
-                are from the one my own company runs on.
+                I build small operations systems: orders, approvals, stock, and assistants that draft proposals for human approval. The
+                screens below are from the one my own company runs on.
               </p>
               <div className="cta-row">
                 <a className="btn primary" href="#contact">
@@ -137,7 +136,7 @@ export default function Home() {
           <div className="wrap quote-block reveal">
             <p className="label">Manbrella Assistant · internal project</p>
             <div className="quote-top">
-              <p className="display pull">The model has no send button. A person does.</p>
+              <p className="display pull">Proposals wait in the approvals list for a person to act on.</p>
               <figure className="frame browser crop">
                 <Shot
                   src="/screens/assistant-proposals.webp"
@@ -149,8 +148,8 @@ export default function Home() {
             </div>
             <div className="quote-grid">
               <p className="muted quote-lede">
-                Staff ask for drafts, lookups and expense entries through Telegram and Gmail. Requests show up as proposals in Manbrella
-                OS, where a person reviews and approves them before any record is created.
+                Staff request drafts, lookups and expense entries through Telegram and Gmail. Requests show up as proposals in Manbrella
+                OS with Approve and Deny actions.
               </p>
               <dl className="facts three">
                 {assistantFacts.map((f) => (
@@ -226,8 +225,8 @@ export default function Home() {
               <p className="label">Android app · in development</p>
               <h3 className="display h3">ScratchPad</h3>
               <p className="muted">
-                Voice scratch paper for ideas that show up while you drive. It keeps your exact words, then a model running on the phone
-                asks the follow-up questions.
+                Voice scratch paper for ideas that show up while you drive. It keeps your exact words and asks follow-up questions to fill
+                out the note.
               </p>
               <p className="stack">Kotlin · Jetpack Compose · LiteRT-LM</p>
             </article>
@@ -284,7 +283,7 @@ export default function Home() {
               <p>Orders, approvals, an assistant for email and chat, and the pipeline that builds and checks all of it.</p>
               <p>
                 My tools are used by people who have a truck to load, and they tell me quickly when something is wrong. I build carefully,
-                I keep a person on every send, and I say so when I do not know something.
+                design around human approval before sending, and say so when I do not know something.
               </p>
             </div>
           </div>
@@ -297,7 +296,7 @@ export default function Home() {
               <p className="muted">Outline what your team copies, checks or chases every week, using a sample with private details removed.</p>
               <p className="muted">A good starting brief covers what needs to happen, what should stay manual, and whether software is worth building at all.</p>
             </div>
-            <IntakeForm canSubmit={canSubmit} />
+            <IntakeForm />
           </div>
         </section>
       </main>
@@ -305,7 +304,7 @@ export default function Home() {
       <footer className="site-footer">
         <div className="wrap footer-row">
           <span>lvkm.dev · Victor Manalang</span>
-          <span>Every screen on this page shows made-up demo data.</span>
+          <span>All product screenshots show made-up demo data.</span>
         </div>
       </footer>
     </>

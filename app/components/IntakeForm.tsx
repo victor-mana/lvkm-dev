@@ -2,80 +2,36 @@
 
 import { useState, type FormEvent } from "react";
 
-type Status = {
-  kind: "idle" | "submitting" | "done" | "error";
-  message: string;
-};
-
-export function IntakeForm({ canSubmit }: { canSubmit: boolean }) {
-  const [status, setStatus] = useState<Status>({ kind: "idle", message: "" });
+export function IntakeForm() {
+  const [status, setStatus] = useState("");
   const [brief, setBrief] = useState("");
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    const form = e.currentTarget;
-    const data = new FormData(form);
+    const data = new FormData(e.currentTarget);
     const get = (k: string) => String(data.get(k) ?? "").trim();
 
-    const payload = {
-      name: get("name"),
-      email: get("email"),
-      company: get("company"),
-      process: get("process"),
-      website: get("website"),
-    };
+    const lines = [
+      `Name: ${get("name")}`,
+      `Work email: ${get("email")}`,
+      get("company") ? `Company: ${get("company")}` : null,
+      "",
+      get("process"),
+    ]
+      .filter((line): line is string => line !== null)
+      .join("\n");
 
-    if (!canSubmit) {
-      const lines = [
-        `Name: ${payload.name}`,
-        `Work email: ${payload.email}`,
-        payload.company ? `Company: ${payload.company}` : null,
-        "",
-        payload.process,
-      ]
-        .filter((line): line is string => line !== null)
-        .join("\n");
-      setBrief(lines);
-      try {
-        await navigator.clipboard.writeText(lines);
-        setStatus({
-          kind: "done",
-          message: "Brief copied to your clipboard. Direct form delivery is not connected on this site yet.",
-        });
-      } catch {
-        setStatus({
-          kind: "done",
-          message: "Brief prepared below. Direct form delivery is not connected on this site yet.",
-        });
-      }
-      return;
-    }
-
-    setStatus({ kind: "submitting", message: "" });
+    setBrief(lines);
     try {
-      const res = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload),
-      });
-      if (!res.ok) {
-        const err = (await res.json().catch(() => ({}))) as { error?: string };
-        setStatus({ kind: "error", message: err.error || "Could not send right now. Please try again later." });
-        return;
-      }
-      form.reset();
-      setStatus({ kind: "done", message: "Received. Your process note has been submitted." });
+      await navigator.clipboard.writeText(lines);
+      setStatus("Brief copied to your clipboard. Direct form delivery is not connected on this site yet.");
     } catch {
-      setStatus({ kind: "error", message: "Network error. Please try again." });
+      setStatus("Brief prepared below. Direct form delivery is not connected on this site yet.");
     }
   }
 
   return (
     <form className="intake" onSubmit={onSubmit}>
-      <div className="hp" aria-hidden="true">
-        <label htmlFor="cf-website">Website</label>
-        <input id="cf-website" name="website" tabIndex={-1} autoComplete="off" />
-      </div>
       <div className="two">
         <div className="f">
           <label htmlFor="cf-name">Name</label>
@@ -101,22 +57,17 @@ export function IntakeForm({ canSubmit }: { canSubmit: boolean }) {
         />
       </div>
       <div className="form-foot">
-        <span className="small muted">
-          {canSubmit
-            ? "Sent directly through the site contact endpoint. Share only a sanitized sample."
-            : "Prepares a plain-text brief you can copy. Direct form delivery is not connected on this site yet."}
-        </span>
-        <button className="btn primary" type="submit" disabled={status.kind === "submitting"}>
-          {canSubmit ? (status.kind === "submitting" ? "Sending..." : "Send the process") : "Copy process brief"}{" "}
-          <span className="arr" aria-hidden="true">→</span>
+        <span className="small muted">Prepares a plain-text brief you can copy. Direct form delivery is not connected on this site yet.</span>
+        <button className="btn primary" type="submit">
+          Copy process brief <span className="arr" aria-hidden="true">→</span>
         </button>
       </div>
-      {status.message && (
-        <p role="status" className={status.kind === "error" ? "status error" : "status"}>
-          {status.message}
+      {status && (
+        <p role="status" className="status">
+          {status}
         </p>
       )}
-      {brief && !canSubmit && (
+      {brief && (
         <pre className="brief-out" aria-label="Prepared process brief">
           {brief}
         </pre>
